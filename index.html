@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nitro Kart Racers — Arcade racing for iPhone and iPad</title>
+<meta name="description" content="Meet Sprout and the crew. Explore eight circuits, preview the music from Home and Skyhaven and learn how to play Nitro Kart Racers on iPhone and iPad.">
+<meta name="theme-color" content="#062634">
+<link rel="icon" href="bolt.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="race.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="index.html"><img src="bolt.svg" width="54" height="40" alt="">Nitro Kart Racers</a>
+<nav aria-label="Main"><a href="#tracks">Tracks</a><a href="#racers">Racers</a><a href="support.html">Support</a></nav>
+</div></header>
+<main>
+<div class="splash">
+<div class="hero wrap">
+<img class="art" fetchpriority="high" src="assets/racer.webp" width="1254" height="1254" alt="Sprout leans into a turn in a lime green kart, trailing streaks of light.">
+<div class="intro">
+<span class="tag"><i></i> Coming to iPhone &amp; iPad</span>
+<h1>Nitro <span>Kart Racers</span></h1>
+<p>Drift through Glowcap Grove, jump over a steam train on Amber Express and blast off into orbit in Skyhaven.</p>
+<div class="actions">
+<a href="#tracks" class="primary">Explore tracks <span aria-hidden="true">↓</span></a>
+<div class="soundtrack" id="music" role="group" aria-label="Soundtrack previews">
+<button id="listen" type="button" aria-controls="theme" aria-label="Play Kart Grand Prix">
+<span class="play" aria-hidden="true"></span>
+<span class="song" aria-live="polite"><span id="sound-label">Home · 0:45</span><strong id="song-name">Kart Grand Prix</strong></span>
+</button>
+<button id="change-song" type="button" aria-controls="theme" aria-label="Switch to Skyhaven music" title="Switch to Skyhaven music">
+<svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M3 3v14l11-7zM15 3h3v14h-3z"/></svg>
+</button>
+<audio id="theme" preload="none" src="assets/kart-grand-prix.mp3" data-skyhaven="assets/checkpoint-groove.mp3"></audio>
+</div>
+</div>
+</div></div>
+</div>
+<section class="wrap" id="tracks">
+<div class="section-heading"><div><div class="overline">Circuit guide</div><h2>Pick your track</h2></div>
+<div class="paging"><span id="position" aria-live="polite" aria-atomic="true"></span><button type="button" aria-label="Previous track" id="prev">←</button><button type="button" aria-label="Next track" id="next">→</button></div></div>
+<div class="circuits" role="region" tabindex="0" aria-label="Eight circuits. Scroll horizontally to explore.">
+<article><div class="land"></div><h3>Clover Canopy</h3><p>1.78 km · Starter track</p></article>
+<article><div class="land" style="--y:100%"></div><h3>Glowcap Grove</h3><p>2.08 km · Starter track</p></article>
+<article><div class="land extra"></div><h3>Pearl Lagoon</h3><p>3.20 km · Starter track</p></article>
+<article><div class="land" style="--x:100%"></div><h3>Mariner Bay</h3><p>2.42 km · 250 seeds</p></article>
+<article><div class="land" style="--y:50%"></div><h3>Lantern Gorge</h3><p>2.23 km · 350 seeds</p></article>
+<article><div class="land" style="--x:100%;--y:50%"></div><h3>Frostveil Circuit</h3><p>2.32 km · 450 seeds</p></article>
+<article><div class="land extra" style="--y:100%"></div><h3>Amber Express</h3><p>2.84 km · 600 seeds</p></article>
+<article><div class="land" style="--x:100%;--y:100%"></div><h3>Skyhaven</h3><p>2.94 km · 800 seeds</p></article>
+</div>
+</section>
+<section class="crew" id="racers"><div class="wrap lineup">
+<div><div class="overline">Driver spotlight</div><h2>Meet the racers</h2>
+<p>All five drivers are ready from the start. Pick a portrait to find your favorite kart.</p>
+<div class="faces" role="group" aria-label="Playable drivers">
+<button aria-pressed="true" aria-label="Moss" data-kart="Acorn Rover"><span class="portrait moss"></span></button>
+<button aria-pressed="false" aria-label="Ember" data-kart="Lantern Rocket"><span class="portrait ember"></span></button>
+<button aria-pressed="false" aria-label="Mariner" data-kart="Tide Skiff"><span class="portrait mariner"></span></button>
+<button aria-pressed="false" aria-label="Lavender" data-kart="Dream Coupe"><span class="portrait violet"></span></button>
+<button aria-pressed="false" aria-label="Sprout" data-kart="Sunny Sprinter"><span class="portrait klibo"></span></button>
+</div>
+<a class="guide" href="support.html#modes">Explore race modes and cups →</a></div>
+<figure aria-live="polite"><span id="driver" class="portrait moss"></span><figcaption><b>Moss</b><span>Acorn Rover</span></figcaption></figure>
+</div></section>
+</main>
+<footer><div class="wrap bar"><a class="brand" href="index.html"><img src="bolt.svg" width="44" height="34" alt="">Nitro Kart Racers</a><nav aria-label="Footer"><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></nav></div></footer>
+</body></html>
